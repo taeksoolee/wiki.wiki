@@ -1,3 +1,6 @@
 # carbon design system
-[carbon](https://carbondesignsystem.com/)
+[carbon main](https://carbondesignsystem.com/)
 
+
+# shoelace
+[shoelace main](https://shoelace.style/)
