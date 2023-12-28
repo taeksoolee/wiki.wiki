@@ -1,24 +1,24 @@
 # carbon design system 
-[carbon](https://carbondesignsystem.com/)
+- [docs](https://carbondesignsystem.com/)
 
 # shoelace
-[shoelace](https://shoelace.style/)
+- [docs](https://shoelace.style/)
 
 # clarity design
-[clarity](https://clarity.design/)
+- [docs](https://clarity.design/)
 
 # fast design
 > microsoft
-[fast](https://www.fast.design/)
+- [docs](https://www.fast.design/)
 
 # nordhealth design
-[nordhealth design](https://nordhealth.design/)
+- [docs](https://nordhealth.design/)
 
 # design-system.w3
-[design-system.w3](https://design-system.w3.org/)
+- [docs](https://design-system.w3.org/)
 
 # mozilla protocol
-[mozilla](https://protocol.mozilla.org/)
+- [docs](https://protocol.mozilla.org/)
 
 # crayons freshworks
-[crayons](https://crayons.freshworks.com/)
+- [docs](https://crayons.freshworks.com/)
