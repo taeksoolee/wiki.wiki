@@ -1,3 +1,5 @@
+## generic
+
 ## satisfies operator
 > \>= v4.9
 
