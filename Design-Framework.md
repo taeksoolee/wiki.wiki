@@ -1,24 +1,24 @@
-# carbon design system 
-- [docs](https://carbondesignsystem.com/)
+# [carbon design system](https://carbondesignsystem.com/) 
+- web component
 
-# shoelace
-- [docs](https://shoelace.style/)
+# [shoelace](https://shoelace.style/)
+- web component
 
-# clarity design
-- [docs](https://clarity.design/)
+# [clarity design](https://clarity.design/)
+- web component
 
-# fast design
+# [fast design](https://www.fast.design/)
 > microsoft
-- [docs](https://www.fast.design/)
+- web component
 
-# nordhealth design
-- [docs](https://nordhealth.design/)
+# [nordhealth design](https://nordhealth.design/)
+- web component
 
-# design-system.w3
-- [docs](https://design-system.w3.org/)
+# [design-system.w3](https://design-system.w3.org/)
+- web component
 
-# mozilla protocol
-- [docs](https://protocol.mozilla.org/)
+# [mozilla protocol](https://protocol.mozilla.org/)
+- web component
 
-# crayons freshworks
-- [docs](https://crayons.freshworks.com/)
+# [crayons freshworks](https://crayons.freshworks.com/)
+- web component
