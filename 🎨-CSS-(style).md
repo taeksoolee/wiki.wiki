@@ -27,8 +27,8 @@
 ## [design-system.w3](https://design-system.w3.org/)
 > web component
 
-# [mozilla protocol](https://protocol.mozilla.org/)
+## [mozilla protocol](https://protocol.mozilla.org/)
 > web component
 
-# [crayons freshworks](https://crayons.freshworks.com/)
+## [crayons freshworks](https://crayons.freshworks.com/)
 > web component
