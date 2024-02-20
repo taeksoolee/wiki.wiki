@@ -7,7 +7,7 @@ npm i -g parcel-bundler
 parcel index.html
 parcel index.html --https # run with https
 ```
-- Static plugin
+### 🔌 Static Plugin
 1. install
 ```shell
 npm i -D parcel-plugin-static-files-copy
