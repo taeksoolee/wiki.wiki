@@ -1,1 +1,1 @@
-[favicon-generator](https://www.favicon-generator.org/)
+### 💡 [favicon-generator](https://www.favicon-generator.org/)
