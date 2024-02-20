@@ -7,4 +7,8 @@
 ```html
 <i class="fa-regular fa-square"></i>
 ```
+
+## [ionic](https://ionic.io/ionicons)
+
+
 ## [material3](https://m3.material.io/styles/icons/overview)
