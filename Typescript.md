@@ -1,8 +1,11 @@
-# generic
+💡 [handbook](https://www.typescriptlang.org/ko/docs/handbook/)
 
-# [utility types](https://www.typescriptlang.org/ko/docs/handbook/utility-types.html)
+# 🧩 Generic
 
-# satisfies operator
+# 🧩 Utility Types
+[Docs](https://www.typescriptlang.org/ko/docs/handbook/utility-types.html)
+
+# 🧩 satisfies operator
 > \>= v4.9
 
 [Article](https://velog.io/@jay/TS-4.9-satisfies), [PR](https://github.com/microsoft/TypeScript/pull/46827)
