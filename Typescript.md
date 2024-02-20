@@ -4,6 +4,7 @@
 
 # satisfies operator
 > \>= v4.9
+
 [Article](https://velog.io/@jay/TS-4.9-satisfies), [PR](https://github.com/microsoft/TypeScript/pull/46827)
 ```ts
 const palette = {
