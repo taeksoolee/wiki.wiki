@@ -1,5 +1,6 @@
-# Matrial
+# Material
 - [mui](https://mui.com/) (for react)
+- [material angular](https://material.angular.io/) (for angular)
 
 # [Bootstrap](https://getbootstrap.com/)
 - [coreui](https://coreui.io/)
