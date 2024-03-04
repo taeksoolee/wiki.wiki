@@ -1,4 +1,4 @@
-## object freeze
+## ❄️ object freeze
 ```js
 const obj = { foo: 'bar' };
 
