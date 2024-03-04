@@ -1,6 +1,5 @@
 ## 🚌 Javascript APIs
-> web browser에서 사용 할 수 있는 APIs
-- (mdn)[https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API]
+> [mdn docs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API)
 
 ### 💡 Array
 
