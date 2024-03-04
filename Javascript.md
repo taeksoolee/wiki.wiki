@@ -1,4 +1,14 @@
-## 🚌 Javascript APIs
+## object freeze
+```js
+const obj = { foo: 'bar' };
+
+Object.preventExtensions(obj); // 속성 추가 금지
+Object.seal(obj); // 속성 추가 및 기존 속성 삭제 금지
+Object.freeze(obj); // 속성 추가 및 기존 속성 삭제, 변경 금지
+```
+- 
+
+## 🚌 APIs
 > [mdn docs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API)
 
 ### 💡 Array
