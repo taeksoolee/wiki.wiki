@@ -1,10 +1,10 @@
-## Javascript APIs
+## 🚌 Javascript APIs
 > web browser에서 사용 할 수 있는 APIs
 - (mdn)[https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API]
 
-### Array
+### 💡 Array
 
-### Intl
+### 💡 Intl
 - 국제화 표준을 위한 API로 formatter 등을 사용할 수 있다.
 
 ### 🤔 Temporal
