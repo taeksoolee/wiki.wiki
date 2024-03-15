@@ -18,3 +18,8 @@ Object.freeze(obj); // 속성 추가 및 기존 속성 삭제, 변경 금지
 ### 🤔 Temporal
 - 날짜를 다루는 기능을 제공한다.
 - 2024/01/01 기준으로 3(실험적인)단계로 일반적으로 브라우저에서 사용할 수 없다.
+
+
+## Libs
+### Tooltip
+- [typpy.js](https://atomiks.github.io/tippyjs/)
