@@ -4,6 +4,7 @@
 ### Array
 
 ### Fetch 
+> [Docs](https://developer.mozilla.org/ko/docs/Web/API/Fetch_API/Using_Fetch)
 ```js
 fetch('//path/url').then(res => res.json()) // Promise<Data>
 ``` 
