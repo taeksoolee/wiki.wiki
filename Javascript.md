@@ -14,9 +14,23 @@
 ### UI
 - [tooltip] [typpy.js](https://atomiks.github.io/tippyjs/)
 
+### Fetch
+- [axios](https://axios-http.com/kr/docs/intro) - xhr 구현체
+- [ty](https://github.com/sindresorhus/ky#readme) - fetch api 기반 구현체
+- [alova](https://alova.js.org/) - 전략 패턴
+
 ### Utility
-- [lodash](https://lodash.com/)
-- [numeraljs](http://numeraljs.com/)
+- [lodash](https://lodash.com/) - 다양한 유틸리티 제공 (lodash-es)
+- [rxjs](https://rxjs.dev/) - Reactive js 구현체
+- [validator](https://github.com/validatorjs/validator.js) - validator 유틸리티
+
+### Time
+- [moment](https://momentjs.com/)
+- [dayjs](https://day.js.org/)
+- [agojs](https://github.com/agojs/create-ago)
+
+### Format
+- [numeraljs](http://numeraljs.com/) - 숫자 포맷
 
 ## 💡 Tip
 ### ❄️ object freeze
