@@ -66,5 +66,5 @@ const palette = {
 - [PR](https://github.com/microsoft/TypeScript/pull/46827)
 
 # 📚 Libs
-- (type-fest)[https://github.com/sindresorhus/type-fest#readme]
-- (utility-types)[https://github.com/piotrwitek/utility-types]
+- [type-fest](https://github.com/sindresorhus/type-fest#readme)
+- [utility-types](https://github.com/piotrwitek/utility-types)
