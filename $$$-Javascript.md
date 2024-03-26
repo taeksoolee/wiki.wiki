@@ -3,6 +3,11 @@
 
 ### Array
 
+### Fetch 
+```js
+fetch('//path/url').then(res => res.json()) // Promise<Data>
+``` 
+
 ### Intl
 - 국제화 표준을 위한 API로 formatter 등을 사용할 수 있다.
 
