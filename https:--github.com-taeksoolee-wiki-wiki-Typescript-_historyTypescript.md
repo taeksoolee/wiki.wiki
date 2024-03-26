@@ -59,10 +59,10 @@ const palette = {
     bleu: [0, 0, 255] //  ~~~~ The typo is now caught!
 } satisfies Record<Colors, string | RGB>;
 ```
+- [PR](https://github.com/microsoft/TypeScript/pull/46827)
 
 ## Article
 - [Article](https://velog.io/@jay/TS-4.9-satisfies)
-- [PR](https://github.com/microsoft/TypeScript/pull/46827)
 
 # 📚 Libs
 - [type-fest](https://github.com/sindresorhus/type-fest#readme)
