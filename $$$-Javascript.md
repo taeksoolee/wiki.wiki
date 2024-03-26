@@ -43,6 +43,10 @@
 - [chart] [highcharts](https://www.highcharts.com/)
 - [chart] [apexachart](https://apexcharts.com/)
 
+## 
+- [stimulus](https://stimulus.hotwired.dev/)
+- [angularjs](https://angularjs.org/) - angular 1.x
+
 ## 💡 Tip
 ### ❄️ object freeze
 ```js
