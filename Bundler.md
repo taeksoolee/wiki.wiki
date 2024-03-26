@@ -1,6 +1,12 @@
 # [Webpack](https://webpack.kr/)
 
 # [Vite](https://ko.vitejs.dev/guide/)
+> 18+ 20+ nodejs 버전이 필요하며, 일부 템플릿에는 더 높은 버전이 필요할 수 있다.
+
+## Getting Started
+```
+npm create vite@latest my-app -- --template react
+```
 
 # [Turbopack](https://turbo.build/pack)
 
