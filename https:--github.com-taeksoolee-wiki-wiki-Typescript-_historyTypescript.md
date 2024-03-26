@@ -1,4 +1,3 @@
-# Typescript
 > 💡 [handbook](https://www.typescriptlang.org/ko/docs/handbook/)
 
 ### 🧩 Generic
