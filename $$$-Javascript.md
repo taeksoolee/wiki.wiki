@@ -54,7 +54,7 @@ fetch('//path/url').then(res => res.json()) // Promise<Data>
 - [angularjs](https://angularjs.org/) - angular 1.x
 
 ## 💡 Tip
-### ❄️ object freeze
+### 객체를 Immutable하게 만드는 방법
 ```js
 const obj = { foo: 'bar' };
 
