@@ -62,3 +62,27 @@ Object.preventExtensions(obj); // 속성 추가 금지
 Object.seal(obj); // 속성 추가 및 기존 속성 삭제 금지
 Object.freeze(obj); // 속성 추가 및 기존 속성 삭제, 변경 금지
 ```
+
+### fetch를 취소하는 방법
+1. AbortController를 사용하여 요청 취소
+```ts
+AbortController.timeout = function(ms: number) {
+  const abortController = new AbortController();
+  setTimeout(() => abortController.abort(), ms);
+  return abortController;
+}
+
+fetch('path/to/url', {
+  // ...
+  signal: AbortController.timeout(5000),
+})
+```
+2. Promise.race를 사용하여 특정 시간 이후로는 응답을 하지 않도록 처리
+```js
+const result = await Promise.race([
+  fetch('path/to/url', {
+    // ...
+  }),
+  setTimeout(() => Promise.reject('요청 취소'), 5000),
+])
+```
